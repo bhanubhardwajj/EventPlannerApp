@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/eventListFragment">
+
+    <fragment
+        android:id="@+id/eventListFragment"
+        android:name="com.deakin.eventplanner.ui.list.EventListFragment"
+        android:label="@string/title_events"
+        tools:layout="@layout/fragment_event_list"
+        xmlns:tools="http://schemas.android.com/tools">
+
+        <action
+            android:id="@+id/action_list_to_edit"
+            app:destination="@id/eventEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/eventEditFragment"
+        android:name="com.deakin.eventplanner.ui.edit.EventEditFragment"
+        android:label="@string/title_add"
+        tools:layout="@layout/fragment_event_edit"
+        xmlns:tools="http://schemas.android.com/tools">
+
+        <argument
+            android:name="eventId"
+            android:defaultValue="0L"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_edit_to_list"
+            app:destination="@id/eventListFragment"
+            app:popUpTo="@id/eventListFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

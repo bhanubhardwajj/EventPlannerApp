@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Event Planner</string>
+
+    <string name="title_events">Events</string>
+    <string name="title_add">Add Event</string>
+
+    <string name="add_event">Add Event</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="save_event">Save</string>
+    <string name="delete_event">Delete</string>
+
+    <string name="hint_title">Title</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_location">Location</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_time">Time</string>
+
+    <string name="empty_message">No upcoming events.\nTap the + button to add one.</string>
+
+    <string name="event_saved">Event saved successfully</string>
+    <string name="event_updated">Event updated</string>
+    <string name="event_deleted">Event deleted</string>
+
+    <string name="error_title_required">Title is required</string>
+    <string name="error_date_required">Please pick a date</string>
+    <string name="error_past_date">Date cannot be in the past</string>
+    <string name="error_check_fields">Please fill in the required fields</string>
+
+    <string-array name="category_options">
+        <item>Work</item>
+        <item>Social</item>
+        <item>Travel</item>
+        <item>Personal</item>
+        <item>Health</item>
+        <item>Other</item>
+    </string-array>
+</resources>
